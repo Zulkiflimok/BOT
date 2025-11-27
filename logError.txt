@@ -1,0 +1,7 @@
+
+[ Selasa, 15 - 07 - 2025 | 09:29:33 ] cannot access local variable 'operations' where it is not associated with a value
+[ Selasa, 15 - 07 - 2025 | 09:31:24 ] cannot access local variable 'operations' where it is not associated with a value
+[ Selasa, 15 - 07 - 2025 | 09:33:15 ] cannot access local variable 'operations' where it is not associated with a value
+[ Selasa, 15 - 07 - 2025 | 09:55:35 ] cannot access local variable 'operations' where it is not associated with a value
+[ Selasa, 15 - 07 - 2025 | 09:57:40 ] cannot access local variable 'operations' where it is not associated with a value
+[ Selasa, 15 - 07 - 2025 | 09:59:30 ] cannot access local variable 'operations' where it is not associated with a value
